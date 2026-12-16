@@ -1,0 +1,4 @@
+Datu kopa: Internet Firewall Data Set
+Avots: https://archive.ics.uci.edu/dataset/542/internet+firewall+data
+Lejupielādes datums: 16.12.2026.
+Licence: informācija par licenci pieejama datu kopas avota lapā.
